@@ -1,0 +1,15 @@
+info:
+  name: loginUser
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:27017/karibu_groceries_db
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
