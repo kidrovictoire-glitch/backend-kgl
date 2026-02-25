@@ -5,7 +5,15 @@ info:
 
 http:
   method: POST
-  url: http://localhost:27017/karibu_groceries_db
+  url: http://localhost:3000/users/login
+  body:
+    type: json
+    data: |-
+      {
+        "username": "vict",
+        "password": "vic1234",
+        "role": "Sales Agent"
+      }
   auth: inherit
 
 settings:
